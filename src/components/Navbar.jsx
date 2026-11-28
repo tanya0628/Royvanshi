@@ -9,8 +9,8 @@ function Navbar() {
   return (
     <nav className="navbar">
       <div className="logo">
-        <img src="/logo.png" alt="logo" />
-        <h2>Royvanshi Pvt. Ltd.</h2>
+        <img src="/log.jpeg" alt="logo" />
+        {/* <h2>Royvanshi Pvt. Ltd.</h2> */}
       </div>
 
       <div

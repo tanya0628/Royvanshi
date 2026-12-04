@@ -12,6 +12,8 @@ import Testimonials from "./components/Testimonials";
 
 import About from "./pages/About";
 import CompaniesServices from "./pages/CompanyServices";
+import Team from "./pages/Team";
+import Contact from "./pages/Contact";
 
 
 function Home() {
@@ -38,6 +40,8 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
         <Route path="/services" element={<CompaniesServices />} /> 
+          <Route path="/team" element={<Team />} /> 
+            <Route path="/contact" element={<Contact />} /> 
       </Routes>
       
     </>
